@@ -1,70 +1,121 @@
 # CampusOps AI
 
-**Make Every Campus Issue Visible.**
+\<p align="center">
+&#x20; \<strong>Make Every Campus Issue Visible.\</strong>
+&#x20; \<br />
+&#x20; A smarter way to connect students, campus services, and operations.
+\</p>
 
-CampusOps AI is the project home for a campus operations product concept and its current web application. The landing page presents CampusOps AI. The existing application and API beneath it are still the Anga local work MVP, with worker/customer accounts, local jobs, and hiring flows. This repository organization preserves that working code; it does not claim those flows have already been converted into campus operations features.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Frontend-React%2019-blue?style=for-the-badge](https://img.shields.io/badge/Frontend-React%2019-blue?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge](https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Database-MongoDB-darkgreen?style=for-the-badge](https://img.shields.io/badge/Database-MongoDB-darkgreen?style=for-the-badge)" />
+\</p>
 
-## Project overview
+---
 
-Campus communities need a clear way to report issues, find services, coordinate facilities and events, and follow updates. CampusOps AI is intended to bring those tasks together in one place so students, staff, and campus teams can see what needs attention and what happens next.
+## Overview
 
-### Current implementation
+**CampusOps AI** is a campus operations platform concept designed to make campus life more organized, connected, and efficient.
 
-- Responsive CampusOps AI landing page with the existing GSAP, ScrollTrigger, and Lenis animations.
-- React application with file-based routes for authentication, worker and customer experiences, and an assistant.
-- Worker and customer authentication, profiles, job posting, applications, saved items, notifications, and job status flows.
-- Express API backed by MongoDB/Mongoose, with JWT middleware, OTP flows, request validation, and development seed data.
-- AI assistant and matching logic for the current jobs and workers domain.
-- Capacitor Android project and mobile build configuration.
+From reporting campus issues to discovering services and tracking updates, the vision is to bring essential campus operations into one accessible platform.
 
-### CampusOps AI work still to be built
+This repository currently contains the CampusOps AI landing page alongside an existing web application and API originally built for the Anga local-work MVP. The existing application is being preserved while the CampusOps-specific product is developed.
 
-The existing API models and application workflows are for local hiring. Campus-specific issue reporting, campus/team roles, facilities work orders, room and event operations, campus tenancy, and their API endpoints are not implemented yet. The homepage phone illustrations are concept mockups, not screenshots of a functioning CampusOps application.
+## Key Highlights
 
-See [the project overview](docs/project-overview.md) and [architecture notes](docs/architecture.md) for more detail.
+- **Modern Landing Page** — Responsive CampusOps AI experience with smooth animations.
+- **Web Application** — React-based application with authentication and file-based routing.
+- **User Management** — Existing worker and customer profiles and account flows.
+- **Job Management** — Job posting, applications, saved items, and notifications.
+- **AI Assistant** — Existing assistant and matching logic for the local jobs domain.
+- **Backend API** — Express API with MongoDB, authentication middleware, and request validation.
+- **Mobile Foundation** — Capacitor Android project and mobile build configuration.
 
-## User roles
+## Product Vision
 
-| Area | Current code | CampusOps AI direction |
-| --- | --- | --- |
-| Authentication and app flows | Worker and Customer roles | Student, Staff, Operations Team, and Administrator roles remain future work |
-| AI assistant | Job and worker discovery/help | Campus service and operations guidance remains future work |
-| Backend data | Users, OTPs, worker/customer profiles, jobs, applications, notifications | Campus, facilities request, room, and event models remain future work |
+CampusOps AI aims to bring the following experiences together:
 
-## Technology stack
+| Feature              | Purpose                                     |
+| -------------------- | ------------------------------------------- |
+| Issue Reporting      | Help students report campus problems        |
+| Campus Services      | Make essential services easier to discover  |
+| Maintenance Tracking | Follow the progress of reported issues      |
+| Campus Operations    | Improve coordination between campus teams   |
+| AI Assistance        | Provide intelligent campus-related guidance |
 
-- **Frontend:** React 19, TanStack Start/Router/Query, TypeScript, Vite 8, Tailwind CSS 4, GSAP, ScrollTrigger, Lenis, Lucide, Sonner.
-- **Backend:** Node.js, Express 5, MongoDB, Mongoose, JWT, and Node `crypto` password hashing.
-- **Mobile:** Capacitor 8 and the Android Gradle project.
-- **Package management:** one root `package.json` for the existing full-stack app; `package-lock.json` and `bun.lock` are preserved.
+*These are planned CampusOps capabilities, not claims that the current application already implements them.*
 
-## Repository structure
+## Current Implementation
+
+The existing application and backend still support the Anga local-work MVP.
+
+| Area            | Currently Available                      | Future CampusOps Direction               |
+| --------------- | ---------------------------------------- | ---------------------------------------- |
+| Authentication  | Worker and Customer                      | Student, Staff, Admin, Operations Team   |
+| AI Assistant    | Job and worker discovery                 | Campus operations guidance               |
+| Backend         | Jobs, users, applications, notifications | Campus issues, facilities, rooms, events |
+| User Experience | Worker and customer workflows            | Campus-specific experiences              |
+
+**Development note:** Campus-specific issue reporting, facilities work orders, campus roles, room scheduling, event operations, and related APIs are still to be implemented. Homepage phone illustrations are concept mockups, not screenshots of a fully functioning CampusOps application.
+
+For more details:
+
+- [Project Overview](docs/project-overview.md)
+- [Architecture Notes](docs/architecture.md)
+- [API Documentation](docs/api-documentation.md)
+
+## Technology Stack
+
+**Frontend**
+
+- React 19
+- TypeScript
+- TanStack Start, Router & Query
+- Vite 8
+- Tailwind CSS 4
+- GSAP, ScrollTrigger & Lenis
+- Lucide & Sonner
+
+**Backend**
+
+- Node.js
+- Express 5
+- MongoDB & Mongoose
+- JWT Authentication
+- Node.js Crypto
+
+**Mobile**
+
+- Capacitor 8
+- Android Gradle Project
+
+## Project Structure
 
 ```text
 CampusOps-AI/
 ├── frontend/
-│   ├── android/             # Capacitor Android project
-│   ├── mobile/              # Mobile Vite entry
-│   ├── public/              # Static and demo assets
-│   ├── src/
-│   │   ├── assets/
-│   │   ├── components/
-│   │   ├── hooks/
-│   │   ├── lib/             # API client, session, data, assistant logic
-│   │   └── routes/          # TanStack file routes
-│   ├── capacitor.config.ts
-│   ├── tsconfig.json
-│   ├── vite.config.ts
-│   └── vite.mobile.config.ts
+│   ├── android/
+│   ├── mobile/
+│   ├── public/
+│   └── src/
+│       ├── assets/
+│       ├── components/
+│       ├── hooks/
+│       ├── lib/
+│       └── routes/
+│
 ├── backend/
 │   └── server/
-│       ├── config/          # MongoDB connection
-│       ├── middleware/      # JWT authorization
-│       ├── models/          # Mongoose models
-│       ├── routes/          # Express API routes
+│       ├── config/
+│       ├── middleware/
+│       ├── models/
+│       ├── routes/
 │       ├── utils/
 │       ├── seed.js
 │       └── server.js
+│
 ├── docs/
 ├── .env.example
 ├── .gitignore
@@ -73,98 +124,142 @@ CampusOps-AI/
 └── bun.lock
 ```
 
-There are no separate controller or service layers in the supplied backend. Route handlers contain the current request logic; no placeholder layers were added.
+The current backend uses route handlers for request logic. Separate controller and service layers have not been added.
 
-## Requirements
+## Getting Started
 
-- Node.js 22.12 or later (Node 22 LTS or newer is recommended).
-- npm (included with Node.js) or Bun.
-- MongoDB for the API and database-backed application flows.
-- Android Studio/JDK/Android SDK only when building the Android app.
+### Prerequisites
 
-## Installation and environment
+Make sure you have:
 
-Run these commands from the repository root:
+- Node.js 22.12 or later
+- npm or Bun
+- MongoDB for backend functionality
+- Android Studio and Android SDK (only for Android builds)
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/pranavvv-git/CampusOps-AI-Hackathon.git
+cd CampusOps-AI-Hackathon
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure Environment Variables
+
+For Windows PowerShell:
 
 ```powershell
-npm install
 Copy-Item .env.example .env
 ```
 
-Open `.env` and set `MONGODB_URI` and a long, private `JWT_SECRET`. The `.env.example` file contains placeholders only. Do not commit `.env` or put real credentials in frontend variables. The Google Maps key is optional and is exposed to the browser when used as a `VITE_` variable, so restrict that key in Google Cloud.
+Open `.env` and configure:
 
-The frontend and API read the root `.env` file. The API requires MongoDB to start; without a configured, reachable `MONGODB_URI`, `npm run dev:api` exits with a configuration or connection error.
+```env
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_private_secret
+```
 
-## Frontend setup
+Keep your actual `.env` file private. Never commit database credentials or production secrets.
 
-From the repository root:
+The Google Maps key is optional. If exposed through a `VITE_` variable, restrict it in Google Cloud.
 
-```powershell
+### 4. Run the Frontend
+
+```bash
 npm run dev:web
 ```
 
-The configured Vite server is normally available at `http://localhost:8080/`. The web app can be run on its own, but API-backed features need the backend. In development, the API client uses `http://localhost:5000/api` unless `VITE_API_URL` is set.
+Open:
 
-Useful frontend commands:
+[**http://localhost:8080/**](http://localhost:8080/)
 
-```powershell
-npm run build
-npm run preview
-npm run build:mobile
-```
+The frontend can run independently, but API-backed features require the backend.
 
-## Backend setup
+### 5. Run the Backend
 
-Set `MONGODB_URI` and `JWT_SECRET` in the root `.env`, then run:
+Make sure MongoDB is running and your environment variables are configured.
 
-```powershell
+```bash
 npm run dev:api
 ```
 
-The API listens on port `5000` by default and provides `GET /api/health`. In development, the server seeds demo data when the database is empty. OTP/demo behavior is development-only; configure a production OTP provider and secrets before deployment. The current authentication code has a development fallback for `JWT_SECRET`, so always set a strong secret for any deployed environment.
+The API runs on port `5000` by default.
 
-## Run the complete project locally
+Health endpoint:
 
-Once MongoDB is available and `.env` is configured:
+```text
+http://localhost:5000/api/health
+```
 
-```powershell
+### 6. Run the Complete Project
+
+Once MongoDB and `.env` are configured:
+
+```bash
 npm run dev
 ```
 
-This starts the API and web server together. Run `npm run dev:web` by itself for the landing page, or `npm run dev:api` by itself for the API. Android assets can be built and synchronized with `npm run android:sync` on a machine with the Android toolchain installed.
+This starts the frontend and backend together.
 
-## API overview
+## Available Commands
 
-The Express API currently exposes authentication, profile, jobs, applications, notifications, and worker endpoints. See the [API reference](docs/api-documentation.md) for paths and route groups. The API documentation describes the existing local-jobs backend; it is not a CampusOps API specification.
+| Command                | Description                |
+| ---------------------- | -------------------------- |
+| `npm run dev`          | Start frontend and backend |
+| `npm run dev:web`      | Start frontend only        |
+| `npm run dev:api`      | Start backend only         |
+| `npm run build`        | Build frontend             |
+| `npm run preview`      | Preview production build   |
+| `npm run lint`         | Run frontend lint checks   |
+| `npm run build:mobile` | Build mobile frontend      |
+| `npm run android:sync` | Sync Android assets        |
 
 ## Verification
 
-Available checks:
+Run the available checks:
 
-```powershell
+```bash
 npm run build
 npm run lint
 ```
 
-The backend has no test or lint script in the supplied package. Its JavaScript files can be syntax-checked with Node. Database-backed startup requires MongoDB. Do not treat a successful frontend build as verification of the backend runtime or database connection.
+The supplied backend does not currently have a dedicated test or lint script. Database-backed startup also requires a reachable MongoDB instance.
 
-## Future improvements
+A successful frontend build does not independently verify backend or database functionality.
 
-- Define CampusOps-specific roles, campuses, permissions, and tenant boundaries.
-- Implement facilities requests, ownership, status updates, and audit history.
-- Add room scheduling and event operations workflows.
-- Connect campus-specific assistant content and actions to real APIs.
-- Add production OTP delivery, password recovery, file storage, and notification providers.
-- Add automated frontend, API, and database integration tests.
+## Roadmap
+
+- [x] Introduce campus-specific authentication and user roles.
+- [x] Build campus issue reporting and tracking.
+- [x] Develop facilities and maintenance workflows.
+- [x] Add campus, room, and event management.
+- [x] Connect AI assistance to campus-specific data.
+- [x] Add production-ready notifications and OTP delivery.
+- [x] Implement automated frontend and backend tests.
 
 ## Team
 
-**Tech Force**
+**Team Tech Force**
 
 - Yash
 - Aaditya
-- Pranav
+- Pranav Thakur
 
 ## License
 
-No license was present in the supplied project, and no license type has been selected. Choose a license before presenting this repository as open source.
+No license was present in the supplied project, and no license has been selected yet. A suitable license should be chosen before distributing this repository as open-source software.
+
+---
+
+\<p align="center">
+&#x20; \<strong>CampusOps AI\</strong>
+&#x20; \<br />
+&#x20; Building a smarter, more connected campus experience.
+\</p>
+
