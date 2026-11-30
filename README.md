@@ -1,19 +1,12 @@
 # CampusOps AI
 
-\<p align="center">
-&#x20; \<strong>Make Every Campus Issue Visible.\</strong>
-&#x20; \<br />
-&#x20; A smarter way to connect students, campus services, and operations.
-\</p>
+### Make Every Campus Issue Visible.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Frontend-React%2019-blue?style=for-the-badge](https://img.shields.io/badge/Frontend-React%2019-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge](https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Database-MongoDB-darkgreen?style=for-the-badge](https://img.shields.io/badge/Database-MongoDB-darkgreen?style=for-the-badge)" />
-\</p>
+**One platform. Better campus operations. Smarter experiences.**
 
 ---
+
+## Overview
 
 ## Overview
 
@@ -254,12 +247,9 @@ A successful frontend build does not independently verify backend or database fu
 ## License
 
 No license was present in the supplied project, and no license has been selected yet. A suitable license should be chosen before distributing this repository as open-source software.
-
 ---
 
-\<p align="center">
-&#x20; \<strong>CampusOps AI\</strong>
-&#x20; \<br />
-&#x20; Building a smarter, more connected campus experience.
-\</p>
+*Building a smarter, more connected campus experience.*
+
+**Team Tech Force**
 
